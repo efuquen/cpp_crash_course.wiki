@@ -1,1 +1,1 @@
-Welcome to the cpp_crash_course wiki!
+Notes are at https://efuquen.github.io/cpp_crash_course/
